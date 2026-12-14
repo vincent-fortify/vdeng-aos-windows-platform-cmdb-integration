@@ -1,3 +1,14 @@
+# AOS Windows Platform (Fortify to UCMDB integration demo)
+
+Demo app (BlabApp, Java/Maven) standing in for the **AOS Windows Platform**, the shared platform the AOS business applications run on.
+
+- **FoD application:** `vdeng-aos-windows-platform-cmdb-integration` (release `main`)
+- **UCMDB CI:** AOS Windows (`4b69e6ca3d3df57dae5f777d4932c26b`, `infrastructure_service`)
+
+`.github/workflows/fortify-ucmdb.yml` runs a Fortify on Demand SAST + SCA scan on every push to `main`, then writes the counts to `vulnerability_details` and sets `vulnerability_status` (`Vulnerable` / `Not Vulnerable`) on the CI through the UCMDB REST API.
+
+---
+
 # BlabApp - Blab-a-Gag
 
 ## About
